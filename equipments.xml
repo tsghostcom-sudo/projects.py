@@ -1,0 +1,142 @@
+<equipements>
+ <equipement id="1">
+  <nom>IMP-Cuisine</nom>
+  <ip>192.168.1.143</ip>
+  <type>imprimante</type>
+  <date_installation>2025-01-27</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="2">
+  <nom>RTR-Depot</nom>
+  <ip>192.168.1.163</ip>
+  <type>routeur</type>
+  <date_installation>2022-10-19</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="3">
+  <nom>SRV-Base</nom>
+  <ip>192.168.1.13</ip>
+  <type>serveur</type>
+  <date_installation>2023-05-14</date_installation>
+  <etat>maintenance</etat>
+ </equipement>
+ <equipement id="4">
+  <nom>IMP-Accueil</nom>
+  <ip>192.168.1.148</ip>
+  <type>imprimante</type>
+  <date_installation>2024-09-27</date_installation>
+  <etat>inactif</etat>
+ </equipement>
+ <equipement id="5">
+  <nom>PC-Atelier</nom>
+  <ip>192.168.1.150</ip>
+  <type>ordinateur</type>
+  <date_installation>2023-06-04</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="6">
+  <nom>PC-Reunion</nom>
+  <ip>192.168.1.146</ip>
+  <type>ordinateur</type>
+  <date_installation>2022-10-07</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="7">
+  <nom>IMP-Compta</nom>
+  <ip>192.168.20.111</ip>
+  <type>imprimante</type>
+  <date_installation>2024-08-19</date_installation>
+  <etat>maintenance</etat>
+ </equipement>
+ <equipement id="8">
+  <nom>PC-Direction</nom>
+  <ip>192.168.10.78</ip>
+  <type>ordinateur</type>
+  <date_installation>2023-03-23</date_installation>
+  <etat>inactif</etat>
+ </equipement>
+ <equipement id="9">
+  <nom>RTR-Etage2</nom>
+  <ip>192.168.1.149</ip>
+  <type>routeur</type>
+  <date_installation>2024-09-16</date_installation>
+  <etat>inactif</etat>
+ </equipement>
+ <equipement id="10">
+  <nom>PC-Caisse</nom>
+  <ip>192.168.20.116</ip>
+  <type>ordinateur</type>
+  <date_installation>2024-10-03</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="11">
+  <nom>SRV-Web</nom>
+  <ip>192.168.10.44</ip>
+  <type>serveur</type>
+  <date_installation>2024-03-16</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="12">
+  <nom>PC-Stock</nom>
+  <ip>192.168.20.21</ip>
+  <type>ordinateur</type>
+  <date_installation>2024-06-23</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="13">
+  <nom>IMP-Bureau</nom>
+  <ip>192.168.10.150</ip>
+  <type>imprimante</type>
+  <date_installation>2025-02-27</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="14">
+  <nom>SRV-Fichiers</nom>
+  <ip>192.168.10.123</ip>
+  <type>serveur</type>
+  <date_installation>2022-01-24</date_installation>
+  <etat>inactif</etat>
+ </equipement>
+ <equipement id="15">
+  <nom>RTR-Etage1</nom>
+  <ip>192.168.20.149</ip>
+  <type>routeur</type>
+  <date_installation>2025-05-23</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="16">
+  <nom>PC-Accueil</nom>
+  <ip>192.168.20.90</ip>
+  <type>ordinateur</type>
+  <date_installation>2022-08-12</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="17">
+  <nom>PC-Comptabilite</nom>
+  <ip>192.168.1.128</ip>
+  <type>ordinateur</type>
+  <date_installation>2022-04-25</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="18">
+  <nom>RTR-Principal</nom>
+  <ip>192.168.20.65</ip>
+  <type>routeur</type>
+  <date_installation>2025-07-28</date_installation>
+  <etat>actif</etat>
+ </equipement>
+ <equipement id="19">
+  <nom>PC-Cuisine</nom>
+  <ip>192.168.1.116</ip>
+  <type>ordinateur</type>
+  <date_installation>2025-09-09</date_installation>
+  <etat>inactif</etat>
+ </equipement>
+ <equipement id="20">
+  <nom>SRV-Backup</nom>
+  <ip>192.168.1.143</ip>
+  <type>serveur</type>
+  <date_installation>2024-12-14</date_installation>
+  <etat>maintenance</etat>
+ </equipement>
+</equipements>
